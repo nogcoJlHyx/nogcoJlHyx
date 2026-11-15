@@ -13,7 +13,12 @@
 
 ### 🛠 Мой стек технологий
 Python, C#, включая все сопутствующие библиотеки и модули разработки конкретно для ваших идей.
-
+- **AI & LLM:** local LLM integration, LLM training, request processing
+- **AI Tooling:** MCP server integration, AI skills configuration
+- **Bot Development:** Telegram bots, LLM-powered assistants
+- **Business Automation:** CRM setup, business process automation
+- **Operations & Analytics:** OTIF metrics
+- **Environment:** Windows, command-line tools
 ---
 
 ### 📊 Статистика активности
