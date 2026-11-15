@@ -3,8 +3,6 @@
 <!--
 **nogcoJlHyx/nogcoJlHyx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-# Привет, я [Ваше Имя] 👋
-
 ### 👨‍💻 Обо мне
 - Специализируюсь: Project Management (!Priority!), AI & Fullstack-разработка (AI Engineer / Product Developer)
 - 🌱 Сейчас углубляюсь: работа с базами данных, 1С, разработка приложений 
