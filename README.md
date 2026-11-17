@@ -1,7 +1,6 @@
 ## Hi there 👋
 
 <!--
-**nogcoJlHyx/nogcoJlHyx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 ### 👨‍💻 Обо мне
 - Специализируюсь: Project Management (!Priority!), AI & Fullstack-разработка (AI Engineer / Product Developer)
