@@ -1,7 +1,5 @@
 ## yo
 
-<!--
-
 ### 👨‍💻 Обо мне
 - Специализируюсь: Project Management (!Priority!), AI & Fullstack-разработка (AI Engineer / Product Developer)
 - 🌱 Сейчас углубляюсь: работа с базами данных, 1С, разработка приложений 
