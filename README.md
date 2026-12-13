@@ -1,4 +1,4 @@
-## yo
+### [yo](https://github.com/nogcoJlHyx/nogcoJlHyx/blob/main/README.md)
 
 ### 👨‍💻 Обо мне
 - Специализируюсь: Project Management (!Priority!), AI & Fullstack-разработка (AI Engineer / Product Developer)
